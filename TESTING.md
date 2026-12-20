@@ -13,7 +13,7 @@ private window) so you can be two users at once. Call them **User A** and **User
 | 1.1 | Register A with valid details | Lands on the workspaces page | Pass |
 | 1.2 | Register again with the same email | Error: email already registered | Pass |
 | 1.3 | Register with a 3-character password | Rejected (min 6) | Pass |
-| 1.4 | Sign in with a wrong password | Error: incorrect email or password | |
+| 1.4 | Sign in with a wrong password | Error: incorrect email or password | Pass |
 | 1.5 | Refresh the page while signed in | Still signed in | Pass |
 | 1.6 | Sign out, then open `/w/anything` | Redirected to login | Pass |
 
@@ -73,14 +73,14 @@ private window) so you can be two users at once. Call them **User A** and **User
 
 In MongoDB Compass, open the `devtrack` database and confirm:
 
-- [ ] `users`: passwords are hashed, not plain text
-- [ ] `workspaces`: members array has the right roles
-- [ ] `tasks`: status, assignee and comments saved correctly
-- [ ] Deleting a project removed its tasks
+- [ tick] `users`: passwords are hashed, not plain text
+- [tick ] `workspaces`: members array has the right roles
+- [tick ] `tasks`: status, assignee and comments saved correctly
+- [tick ] Deleting a project removed its tasks
 
 ## Bugs found and fixed
 
 | Bug | How I found it | Fix |
 |---|---|---|
 | Registering crashed with `next is not a function` | Server terminal error on first register | Removed `next` from the async `pre("save")` hook in `models/User.js` (newer Mongoose versions don't pass it) |
-| _add your own_ | | |
+| | | |
