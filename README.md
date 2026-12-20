@@ -11,9 +11,11 @@ DevTrack puts projects, tasks, owners and deadlines in one place.
 
 ## Screenshots
 
-| Login | Dashboard |
+| **Login** |
 |---|---|
 |<img width="1882" height="957" alt="image" src="https://github.com/user-attachments/assets/b7859408-2661-4ba0-85ea-b00243da9189" />
+| **Dashboard** |
+|---|---|
  | <img width="1871" height="961" alt="image" src="https://github.com/user-attachments/assets/915f0eba-e0f6-4b17-9b9d-e19d03cfe63d" />
  |
 | **Task board** | **Team and roles** |
