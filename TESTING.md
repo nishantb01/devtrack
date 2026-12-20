@@ -73,10 +73,10 @@ private window) so you can be two users at once. Call them **User A** and **User
 
 In MongoDB Compass, open the `devtrack` database and confirm:
 
-- [ tick] `users`: passwords are hashed, not plain text
-- [tick ] `workspaces`: members array has the right roles
-- [tick ] `tasks`: status, assignee and comments saved correctly
-- [tick ] Deleting a project removed its tasks
+- [ confirm ] `users`: passwords are hashed, not plain text
+- [ confirm ] `workspaces`: members array has the right roles
+- [ confirm ] `tasks`: status, assignee and comments saved correctly
+- [ confirm ] Deleting a project removed its tasks
 
 ## Bugs found and fixed
 
