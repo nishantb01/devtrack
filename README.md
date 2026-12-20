@@ -29,7 +29,9 @@ DevTrack puts projects, tasks, owners and deadlines in one place.
 
 
 <!-- TODO: add your own screenshots to docs/screenshots/ with these names, and a demo link below -->
-Demo video: _add link here_
+| **Demo Video** |
+|---|
+| https://drive.google.com/file/d/1KiR12HzkFu9D88JIOdRRGH4zBBc_FPAb/view?usp=drive_link
 
 ## Features
 
